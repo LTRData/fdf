@@ -79,4 +79,10 @@ The [posix](posix/) directory is an incomplete port, not a ready-to-use Linux/ma
 
 ## Credits
 
-By Olof Lagerkvist, LTR Data. The executable resources carry a 2004–2024 copyright notice; the command-line help describes the program as open source freeware.
+By Olof Lagerkvist, LTR Data. The executable resources carry a 2004–2024 copyright notice.
+
+## License
+
+Original source code and documentation by LTR Data are licensed under the [MIT License](LICENSE). Existing copyright notices remain applicable. Third-party code, assets, binaries and dependencies are not relicensed by this grant and retain their own terms.
+
+Shared headers, runtime libraries and other external dependencies retain their own license terms.

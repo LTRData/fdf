@@ -455,7 +455,7 @@ usage()
     fputs("Utility to check for duplicate files.\r\n"
         "\n"
         "Version 1.0.0. Copyright (C) Olof Lagerkvist 2004 - 2019.\r\n"
-        "This program is open source freeware.\r\n"
+        "This program is licensed under the MIT License.\r\n"
         "http://www.ltr-data.se    olof@ltr-data.se\r\n"
         "\n"
         "Usage:\r\n"
