@@ -4,6 +4,10 @@ A Windows command-line utility that finds duplicate file contents and existing h
 
 The Windows implementation supports Unicode filenames and files larger than 4 GiB, with comparison improvements added in 2024–2025. The repository also retains an incomplete POSIX port.
 
+fdf remains in practical use. The incomplete POSIX port and historical Windows build settings do not imply that the main Windows utility is a legacy-only project.
+
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Contents
 
 | Component | Purpose |
