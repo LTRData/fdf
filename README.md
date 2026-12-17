@@ -71,7 +71,7 @@ Hard links require filesystem support and refer to the same underlying file: sub
 
 ### Windows
 
-[fdf.sln](fdf.sln) builds the main utility for Win32 and x64. The project selects the **v120** Visual C++ toolset and Windows SDK version `10.0`, and imports external `..\winstrct.props` plus maintainer-specific absolute paths to WDK 7 and Visual Studio 2013 property sheets. These imports need to be available or adapted for a local build.
+[fdf.sln](fdf.sln) builds the main utility with solution platforms `x86` and `x64`; `x86` maps to the project's `Win32` platform. The project selects the **v120** Visual C++ toolset and Windows SDK version `10.0`, and imports external `..\winstrct.props` plus maintainer-specific absolute paths to WDK 7 and Visual Studio 2013 property sheets. These imports need to be available or adapted for a local build.
 
 The root [Makefile](Makefile) is a separate NMAKE build for both `fdf.exe` and `xorsum.exe`, with `i386`, `AMD64`, `ARM` and `ARM64` cases. It takes `CPU` from `_BUILDARCH` or defaults to `i386`. Prepare the matching compiler environment and CPU output directory before running `nmake`.
 
