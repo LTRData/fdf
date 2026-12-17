@@ -2,7 +2,7 @@
 
 ## Windows
 
-The checked-in fdf.sln and fdf.vcxproj build the main utility for Win32 and x64 with v120 and Windows SDK 10.0. Install the matching Visual C++ and Windows resource/link tools. The project imports ../winstrct.props and maintainer-specific absolute paths for WDK 7 and Visual Studio 2013 compatibility sheets. Arrange the actual imports and historical dependencies or document a permitted local adaptation.
+The checked-in fdf.sln uses solution platforms `x86` and `x64`, mapping `x86` to `Win32` in fdf.vcxproj. Use `/p:Platform=x86` for 32-bit solution builds. The project selects v120 and Windows SDK 10.0. Install the matching Visual C++ and Windows resource/link tools. The project imports ../winstrct.props and maintainer-specific absolute paths for WDK 7 and Visual Studio 2013 compatibility sheets. Arrange the actual imports and historical dependencies or document a permitted local adaptation.
 
 Use [include](https://github.com/LTRData/include) for WinStructured/native headers, matching support libraries (related source in [libsrc](https://github.com/LTRData/libsrc)) and [props](https://github.com/LTRData/props) for shared settings. These repositories do not supply all historical compiled libraries or toolchains. See their BUILD.md files.
 
