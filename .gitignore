@@ -355,3 +355,4 @@ MigrationBackup/
 *.exe
 *.dll
 *.GID
+*.res
